@@ -1,1 +1,2 @@
 Sample project notes
+Updated notes for feature
